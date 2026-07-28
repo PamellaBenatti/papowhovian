@@ -1,4 +1,4 @@
----
+﻿---
 title: "Expresso Mágico 2016"
 date: 2016-09-30T16:33:33
 lastmod: 2017-06-18T20:17:24
@@ -13,7 +13,6 @@ excerpt: "Todos aqueles que me conhecem sabem que não é só Doctor Who que me 
 commentCount: 0
 wpId: 1040
 draft: false
-aliases: ["/2016/09/30/expresso-magico-2016/"]
 ---
 
 Todos aqueles que me conhecem sabem que não é só Doctor Who que me move, a saga Harry Potter também. E eu amo ir em eventos Potterheads e me encontrar com meus amigos Potterheads.
@@ -24,6 +23,8 @@ O primeiro vídeo é de quando eu recebi a carta do evento:
 
  
 
+{{< youtube ugSz8fGPQwE >}}
+
  
 
  
@@ -31,6 +32,8 @@ O primeiro vídeo é de quando eu recebi a carta do evento:
 E o segundo é do evento em si:
 
  
+
+{{< youtube Ojsqnnl39R0 >}}
 
  
 

@@ -95,6 +95,11 @@ function ConvertTo-Markdown {
     # Blockquote
     $m = [regex]::Replace($m, '(?s)<blockquote[^>]*>(.*?)</blockquote>', { param($x) "> $($x.Groups[1].Value.Trim())`n" })
 
+    # YouTube embeds — replace with safe placeholder before HTML stripping
+    $m = [regex]::Replace($m, '(?s)<iframe[^>]*src="https?://(?:www\.)?youtube(?:-nocookie)?\.com/embed/([a-zA-Z0-9_-]+)[^"]*"[^>]*>.*?</iframe>', "`n__YOUTUBE_`$1__`n")
+    $m = [regex]::Replace($m, '(?s)<figure[^>]*wp-block-embed[^>]*>.*?youtube\.com/watch\?v=([a-zA-Z0-9_-]+).*?</figure>', "`n__YOUTUBE_`$1__`n")
+    $m = [regex]::Replace($m, '(?s)<figure[^>]*wp-block-embed[^>]*>.*?youtu\.be/([a-zA-Z0-9_-]+).*?</figure>', "`n__YOUTUBE_`$1__`n")
+
     # Paragraphs and breaks
     $m = $m -replace '<br\s*/?>', "`n"
     $m = $m -replace '<p[^>]*>',  ''
@@ -104,6 +109,11 @@ function ConvertTo-Markdown {
 
     # Remove remaining tags
     $m = [regex]::Replace($m, '<[^>]+>', '')
+
+    # Restore YouTube placeholders as Hugo shortcodes
+    $m = [regex]::Replace($m, '__YOUTUBE_([a-zA-Z0-9_-]+)__', {
+        param($x) "`n{{< youtube $($x.Groups[1].Value) >}}`n"
+    })
 
     # HTML entities (all ASCII-safe in source)
     $entities = [ordered]@{

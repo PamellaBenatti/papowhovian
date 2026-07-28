@@ -1,4 +1,4 @@
----
+﻿---
 title: "David Tennant afirma: “Confie em mim. Eu sou O Doutor.”"
 date: 2017-02-14T01:33:01
 lastmod: 2018-01-04T04:20:57
@@ -13,7 +13,6 @@ excerpt: "David Tennant assegura às pessoas que tudo vai ficar bem em fala emoc
 commentCount: 0
 wpId: 1063
 draft: false
-aliases: ["/2017/02/14/david-tennant-afirma-confie-em-mim-eu-sou-o-doutor/"]
 ---
 
 # David Tennant assegura às pessoas que tudo vai ficar bem em fala emocionante
@@ -33,3 +32,8 @@ Então, ele realçou que o tempo chegou a ser “positivamente rebelde e rebelde
 Texto traduzido e adaptado do original que se encontra neste link: **[http://www.radiotimes.com/news/2017-01-28/david-tennant-assures-people-its-all-going-to-be-ok-in-emotional-speech](http://www.radiotimes.com/news/2017-01-28/david-tennant-assures-people-its-all-going-to-be-ok-in-emotional-speech)**
 
 O vídeo original vocês podem ver logo abaixo, só não consegui colocar legendas no vídeo =/
+
+ 
+ 
+
+{{< youtube 2uQFfpe6C18 >}}

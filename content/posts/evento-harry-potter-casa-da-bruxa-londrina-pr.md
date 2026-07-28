@@ -1,4 +1,4 @@
----
+﻿---
 title: "Evento Harry Potter – Casa da Bruxa Londrina/PR"
 date: 2018-09-30T14:09:26
 lastmod: 2018-11-15T20:39:28
@@ -13,7 +13,6 @@ excerpt: ""
 commentCount: 0
 wpId: 1247
 draft: false
-aliases: ["/2018/09/30/evento-harry-potter-casa-da-bruxa-londrina-pr/"]
 ---
 
 Antes TARDIS do que nunca, não é mesmo?!
@@ -25,3 +24,5 @@ Abaixo vocês podem apreciar o vídeo do Evento Harry Potter!
 Por hoje, nossa viagem em universos paralelos vai ficando por aqui. Mas fiquem ligados que logo logo tem mais viagens aqui no site e no canal!!
 
 Allons-y, e até a nossa próxima viagem pelo tempo e espaço… ou universos paralelos!! <3 =D <3
+
+{{< youtube t3PTiFhDGrY >}}

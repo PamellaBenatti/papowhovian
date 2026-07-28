@@ -1,4 +1,4 @@
----
+﻿---
 title: "Biografia Jon Pertwee"
 date: 2016-03-23T14:08:45
 lastmod: 2017-08-07T19:27:30
@@ -13,7 +13,6 @@ excerpt: "E hoje é dia de falarmos sobre quem deu vida ao terceiro doutor, Jon 
 commentCount: 2
 wpId: 990
 draft: false
-aliases: ["/2016/03/23/biografia-jon-pertwee/"]
 ---
 
 [*](http://papowhovian.com.br/wp-content/uploads/2016/02/terceiro.jpg)
@@ -53,3 +52,5 @@ Mas o que importa mesmo, é que Jon nos deixou um legado e um monte de bons pers
 Bom pessoal, vou terminando por aqui para o texto não se alongar muito, pois acreditem, tem muuuuito o que falar desse cara talentosíssimo. Quem sabe mais pra frente não faço outro texto sobre ele?!
 
 Allons-y e até a nossa próxima viagem no tempo e espaço!! <3 <3
+
+{{< youtube Bv352FQhjFg >}}

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Dossiê Vilania: Abzorbaloff"
 date: 2018-07-22T12:14:31
 lastmod: 2018-09-27T21:02:27
@@ -13,7 +13,6 @@ excerpt: ""
 commentCount: 0
 wpId: 1226
 draft: false
-aliases: ["/2018/07/22/dossie-vilania-abzorbaloff/"]
 ---
 
 Bem-vindos a mais um Papo Whovian! E hoje é estreia de quadro aqui no Papo Whovian, hoje é estreia do Dossiê Vilania. Nesse quadro nós vamos fazer um raio-X completo dos vilões que já vimos na série Doctor Who e em seus spin-offs.
@@ -65,3 +64,5 @@ Bem galera, por hoje é só. Espero que vocês tenham gostado desse novo quadro 
 Aah, e não se esqueçam de nos acompanhar nas redes sociais e se inscrever no nosso canal no YouTube!
 
 Allons-y, e até a nossa próxima viagem pelo tempo e espaço!!
+
+{{< youtube d9b0awdPkEc >}}

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Martha Jones"
 date: 2021-05-23T11:21:02
 lastmod: 2021-05-23T11:23:49
@@ -13,7 +13,6 @@ excerpt: "Bem vindos a mais uma viagem pelo tempo e espaço! E hoje nós vamos f
 commentCount: 0
 wpId: 1303
 draft: false
-aliases: ["/2021/05/23/martha-jones/"]
 ---
 
 *
@@ -97,3 +96,5 @@ Bom galerinha, eu espero que vocês tenham gostado de conhecer um pouco mais sob
 Deixem seus comentários aí embaixo, me digam se gostaram do tema de hoje, qual o próximo companion você quer ver por aqui e o que mais que a Martha fez que você acha importante e eu deixei de mencionar aqui. Não se esqueçam de se inscrever no canal se ainda não é inscrito e de nos seguir nas redes sociais. 
 
 Allons-y e até a nossa próxima viagem pelo tempo e espaço!!
+
+{{< youtube HKZ_kF-Sk0o >}}

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Especial de Natal 2018"
 date: 2019-01-02T17:30:52
 lastmod: 2019-01-02T17:30:52
@@ -13,7 +13,6 @@ excerpt: "Bem-vindos a mais uma viagem pelo tempo e espaço! E hoje é especial 
 commentCount: 0
 wpId: 1272
 draft: false
-aliases: ["/2019/01/02/especial-de-natal-2018/"]
 ---
 
 Bem-vindos a mais uma viagem pelo tempo e espaço! E hoje é especial de natal!
@@ -67,3 +66,5 @@ Eu espero que vocês tenham gostado de relembrar e de conhecer quais foram os es
 Por hoje é tudo, mas antes de ir embora gostaria de te convidar a ficar um pouquinho mais e conhecer um pouco mais do nosso trabalho, assistindo a um próximo vídeo ou lendo um próximo texto e nos acompanhando nas redes sociais.
 
 Allons-y Alonso, e até a nossa próxima viagem pelo tempo e espaço!!
+
+{{< youtube 9Doqq8r8Q8o >}}

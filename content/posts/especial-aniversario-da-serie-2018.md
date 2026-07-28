@@ -1,4 +1,4 @@
----
+﻿---
 title: "Especial Aniversário da Série 2018!"
 date: 2018-12-24T15:07:45
 lastmod: 2018-12-24T15:07:45
@@ -13,7 +13,6 @@ excerpt: "Bem vindos a mais uma viagem pelo tempo e espaço! E hoje não é um P
 commentCount: 0
 wpId: 1257
 draft: false
-aliases: ["/2018/12/24/especial-aniversario-da-serie-2018/"]
 ---
 
 Bem vindos a mais uma viagem pelo tempo e espaço!
@@ -125,3 +124,5 @@ Um dia nós falamos tudo sobre o primeiro arco, mas espero que vocês tenham gos
 Hoje nós vamos ficando por aqui, mas antes ir embora gostaria de te convidar a ficar um pouquinho mais e conhecer um pouco mais do nosso trabalho, assistindo a um próximo vídeo ou lendo um próximo texto e nos acompanhando nas redes sociais.
 
 Allons-y, e até a nossa próxima viagem pelo tempo e espaço!!
+
+{{< youtube BPDVYzGm-NA >}}

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Biografia William Hartnell"
 date: 2016-01-27T17:19:35
 lastmod: 2019-09-02T22:07:20
@@ -13,7 +13,6 @@ excerpt: ""
 commentCount: 
 wpId: 924
 draft: false
-aliases: ["/2016/01/27/biografia-william-hartnell/"]
 ---
 
 Olá gente, bem vindos ao Papo Whovian e ao primeiro texto (e repaginado) das Biografias. Aqui nessa parte nós vamos falar sobre a vida dos atores e atrizes que passaram ou estão passando por Doctor Who. E nada melhor do que começar com o primeiro Doutor. O primeiro ator a dar vida a este personagem icônico foi William Henry Hartnell, também conhecido como Billy ou Bill Hartnell.
@@ -55,3 +54,5 @@ A única biografia publicada de William foi escrita por sua neta Judith “Jessi
 Bom galera, por hoje nossa viagem pelo tempo e espaço vai ficando por aqui. Espero que vocês tenham gostado da biografia que fiz (e refiz) com muito carinho para vocês. Comentem aí embaixo o que acharam e deem sugestões das próximas biografias que vocês querem ver por aqui. 😉
 
 Allons-y, e até a nossa próxima viagem pelo tempo e espaço!!
+
+{{< youtube pfu5JWhdJbs >}}

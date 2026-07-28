@@ -26,7 +26,6 @@ defaultContentLanguage = "pt"
   facebook = "https://www.facebook.com/papowhovian"
   twitter = "https://twitter.com/papowhovian"
   tumblr = ""
-  disqusShortname = ""
 
 [[menus.main]]
   name = "HOME"
