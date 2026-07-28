@@ -2,6 +2,8 @@
 
 Site estático gerado com [Hugo](https://gohugo.io), hospedado no GitHub Pages.
 
+**URL:** https://pamellabenaatti.github.io/papowhovian/
+
 ## Rodando localmente
 
 ```bash
